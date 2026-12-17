@@ -21373,10 +21373,10 @@
             <place type="county" xml:id="place_74">
                 <placeName>Madras</placeName>
                 <location source="#org_geon">
-                    <geo>18.29112, -77.44875</geo>
+                    <geo>13.08784, 80.27847</geo>
                 </location>
                 <idno type="jaraid">74</idno>
-                <idno type="geon">11495534</idno>
+                <idno type="geon">1264527</idno>
             </place>
             <place type="county" xml:id="place_237">
                 <placeName xml:lang="en">Punjab</placeName>
@@ -21464,6 +21464,9 @@
             <place type="town" xml:id="place_197">
                 <placeName xml:lang="en">Bethlehem</placeName>
                 <placeName xml:lang="en">Betlehem</placeName>
+                <location source="#org_geon">
+                    <geo>31.70487, 35.20376</geo>
+                </location>
                 <idno type="jaraid">197</idno>
                 <idno type="geon">284315</idno>
             </place>
@@ -21472,10 +21475,10 @@
                 <placeName source="#org_geon" type="alt" xml:lang="de">Campos</placeName>
                 <placeName source="#org_geon" type="alt" xml:lang="tr">Campos</placeName>
                 <location source="#org_geon">
-                    <geo>39.43099, 3.01935</geo>
+                    <geo>-21.75227, -41.33044</geo>
                 </location>
                 <idno type="jaraid">144</idno>
-                <idno type="geon">2520403</idno>
+                <idno type="geon">3467693</idno>
             </place>
             <place type="town" xml:id="place_141">
                 <placeName xml:lang="en">Manaus</placeName>
@@ -21746,12 +21749,12 @@
             </place>
             <place type="town" xml:id="place_177">
                 <placeName xml:lang="ar-Latn-x-ijmes">Al-Shuwayfāt</placeName>
-                <placeName change="#d2e154 #d6e157" ref="oape:place:370 geon:8134087" xml:lang="ar">الشويفات</placeName>
+                <placeName change="#d2e154 #d6e157" ref="oape:place:370 geon:278139" xml:lang="ar">الشويفات</placeName>
                 <location source="#org_geon">
-                    <geo>30.00806, 31.40942</geo>
+                    <geo>33.80886, 35.52071</geo>
                 </location>
                 <idno type="jaraid">177</idno>
-                <idno type="geon">8134087</idno>
+                <idno type="geon">278139</idno>
             </place>
             <place type="town" xml:id="place_206">
                 <placeName xml:lang="ar-Latn-x-ijmes">Al-ʿAshshār</placeName>
@@ -21902,10 +21905,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">al-Muʿallaqa</placeName>
                 <placeName change="#d2e154" xml:lang="ar">المعلقة</placeName>
                 <location source="#org_geon">
-                    <geo>32.91597, 35.8925</geo>
+                    <geo>33.84306, 35.92083</geo>
                 </location>
                 <idno type="jaraid">221</idno>
-                <idno type="geon">166829</idno>
+                <idno type="geon">279378</idno>
             </place>
             <place type="town" xml:id="place_77">
                 <placeName xml:lang="ar-Latn-x-ijmes">Al-Minyā</placeName>
@@ -22210,10 +22213,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Būlāq</placeName>
                 <placeName change="#d2e154" xml:lang="ar">بولاق</placeName>
                 <location source="#org_geon">
-                    <geo>32.6223, 61.55484</geo>
+                    <geo>30.06041, 31.23147</geo>
                 </location>
                 <idno type="jaraid">6</idno>
-                <idno type="geon">1146359</idno>
+                <idno type="geon">358683</idno>
             </place>
             <place type="town" xml:id="place_127">
                 <placeName change="#d6e157" ref="oape:place:325 geon:3181928" xml:lang="en">Bologna</placeName>
@@ -22343,10 +22346,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Jubayl</placeName>
                 <placeName change="#d2e154" xml:lang="ar">جبيل</placeName>
                 <location source="#org_geon">
-                    <geo>34.94472, 36.70519</geo>
+                    <geo>34.12111, 35.64806</geo>
                 </location>
                 <idno type="jaraid">164</idno>
-                <idno type="geon">11432730</idno>
+                <idno type="geon">273203</idno>
             </place>
             <place type="town" xml:id="place_105">
                 <placeName xml:lang="ar-Latn-x-ijmes">Jidda</placeName>
@@ -22378,13 +22381,13 @@
                 <idno type="geon">2660646</idno>
             </place>
             <place type="town" xml:id="place_52">
-                <placeName change="#d6e157" ref="oape:place:206 geon:8041193" xml:lang="ar-Latn-FR">Jounieh</placeName>
+                <placeName change="#d6e157" ref="oape:place:206 geon:273140" xml:lang="ar-Latn-FR">Jounieh</placeName>
                 <placeName source="#org_geon" type="alt" xml:lang="ar">جونية</placeName>
                 <location source="#org_geon">
-                    <geo>33.41627, 36.15134</geo>
+                    <geo>33.98083, 35.61778</geo>
                 </location>
                 <idno type="jaraid">52</idno>
-                <idno type="geon">8041193</idno>
+                <idno type="geon">273140</idno>
             </place>
             <place type="town" xml:id="place_223">
                 <placeName change="#d6e157" ref="oape:place:377" xml:lang="ar-Latn-x-ijmes">Ḥarīsā</placeName>
@@ -22468,11 +22471,11 @@
                 <placeName source="#org_geon" type="alt" xml:lang="de">Hyderabad</placeName>
                 <placeName source="#org_geon" type="alt" xml:lang="tr">Haydarabad</placeName>
                 <location source="#org_geon">
-                    <geo>25.39242, 68.37366</geo>
+                    <geo>17.38405, 78.45636</geo>
                 </location>
                 <idno type="jaraid">43</idno>
-                <idno type="url">https://en.wikipedia.org/wiki/Hyderabad%2C_Sindh</idno>
-                <idno type="geon">1176734</idno>
+                <idno type="url">https://en.wikipedia.org/wiki/Hyderabad</idno>
+                <idno type="geon">1269843</idno>
             </place>
             <place type="town" xml:id="place_188">
                 <placeName change="#d6e157" ref="oape:place:35 geon:294801" xml:lang="en">Haifa</placeName>
@@ -22829,10 +22832,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Ṣalīmā</placeName>
                 <placeName change="#d2e154" xml:lang="ar">صليمى</placeName>
                 <location source="#org_geon">
-                    <geo>34.25322, 62.49299</geo>
+                    <geo>33.87306, 35.69611</geo>
                 </location>
                 <idno type="jaraid">167</idno>
-                <idno type="geon">1127822</idno>
+                <idno type="geon">268262</idno>
             </place>
             <place type="town" xml:id="place_24">
                 <placeName xml:lang="en">Sanaa</placeName>
@@ -22950,19 +22953,15 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Ṭahṭā</placeName>
                 <placeName change="#d2e154" xml:lang="ar">طهطى</placeName>
                 <location source="#org_geon">
-                    <geo>27.96017, 61.82161</geo>
+                    <geo>26.76866, 31.50198</geo>
                 </location>
                 <idno type="jaraid">89</idno>
-                <idno type="geon">8685944</idno>
+                <idno type="geon">347634</idno>
             </place>
             <place type="town" xml:id="place_91">
                 <placeName xml:lang="ar-Latn-x-ijmes">Ṭūkh</placeName>
                 <placeName change="#d2e154" xml:lang="ar">طوخ</placeName>
-                <location source="#org_geon">
-                    <geo>37.10934, 42.89109</geo>
-                </location>
                 <idno type="jaraid">91</idno>
-                <idno type="geon">446089</idno>
             </place>
             <place type="town" xml:id="place_88">
                 <placeName xml:lang="ar-Latn-x-ijmes">Ṭūkh Qalyūbiyya</placeName>
@@ -23169,10 +23168,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Qanā</placeName>
                 <placeName change="#d2e154" xml:lang="ar">قنى</placeName>
                 <location source="#org_geon">
-                    <geo>36.43842, 41.87641</geo>
+                    <geo>26.16418, 32.72671</geo>
                 </location>
                 <idno type="jaraid">112</idno>
-                <idno type="geon">7046973</idno>
+                <idno type="geon">350550</idno>
             </place>
             <place type="town" xml:id="place_33">
                 <placeName xml:lang="en">Cagliari, <geogName type="island" xml:lang="en">Sardinia</geogName> </placeName>
@@ -23219,10 +23218,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Kirkuk</placeName>
                 <placeName change="#d2e154" xml:lang="ar">كركك</placeName>
                 <location source="#org_geon">
-                    <geo>32.596, 65.41729</geo>
+                    <geo>35.46806, 44.39222</geo>
                 </location>
                 <idno type="jaraid">201</idno>
-                <idno type="geon">1135214</idno>
+                <idno type="geon">94787</idno>
             </place>
             <place type="town" xml:id="place_129">
                 <placeName change="#d6e157" ref="oape:place:356 geon:551487" xml:lang="ar-Latn-x-ijmes">Kazan</placeName>
@@ -23403,6 +23402,9 @@
             <place type="town" xml:id="place_231">
                 <placeName xml:lang="ar-Latn-x-ijmes">Mardin</placeName>
                 <placeName change="#d2e154" xml:lang="ar">مردن</placeName>
+                <location source="#org_geon">
+                    <geo>37.31309, 40.74357</geo>
+                </location>
                 <idno type="jaraid">231</idno>
                 <idno type="geon">304797</idno>
             </place>
@@ -23449,10 +23451,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Mukallā</placeName>
                 <placeName change="#d2e154" xml:lang="ar">مكلى</placeName>
                 <location source="#org_geon">
-                    <geo>33.28261, 67.15723</geo>
+                    <geo>14.54248, 49.12424</geo>
                 </location>
                 <idno type="jaraid">208</idno>
-                <idno type="geon">1450486</idno>
+                <idno type="geon">78754</idno>
             </place>
             <place type="town" xml:id="place_117">
                 <placeName xml:lang="ar-Latn-x-ijmes">Malawī</placeName>
@@ -23468,10 +23470,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Malīlā</placeName>
                 <placeName change="#d2e154" xml:lang="ar">مليلى</placeName>
                 <tei:location source="#org_geon">
-                    <tei:geo>-14.18333, 28.33333</tei:geo>
+                    <tei:geo>35.29369, -2.93833</tei:geo>
                 </tei:location>
                 <idno type="jaraid">104</idno>
-                <tei:idno type="geon">908111</tei:idno>
+                <tei:idno type="geon">2513947</tei:idno>
             </place>
             <place type="town" xml:id="place_156">
                 <placeName xml:lang="en">Mendoza</placeName>
@@ -23550,15 +23552,15 @@
             <place type="town" xml:id="place_32">
                 <placeName xml:lang="ar-Latn-x-ijmes">Naples</placeName>
                 <placeName change="#d2e154" xml:lang="ar">نابولي</placeName>
-                <placeName source="#org_geon" type="alt" xml:lang="en">N'Djamena</placeName>
-                <placeName source="#org_geon" type="alt" xml:lang="fr">Ndjamena</placeName>
-                <placeName source="#org_geon" type="alt" xml:lang="de">Indschamina</placeName>
+                <placeName source="#org_geon" type="alt" xml:lang="en">Naples</placeName>
+                <placeName source="#org_geon" type="alt" xml:lang="fr">Naples</placeName>
+                <placeName source="#org_geon" type="alt" xml:lang="de">Neapel</placeName>
                 <location source="#org_geon">
-                    <geo>12.10672, 15.0444</geo>
+                    <geo>40.85216, 14.26811</geo>
                 </location>
                 <idno type="jaraid">32</idno>
-                <idno type="url">https://en.wikipedia.org/wiki/N%27Djamena</idno>
-                <idno type="geon">2427123</idno>
+                <idno type="url">https://en.wikipedia.org/wiki/Naples</idno>
+                <idno type="geon">3172394</idno>
             </place>
             <place type="town" xml:id="place_202">
                 <placeName xml:lang="ar-Latn-x-ijmes">Najaf</placeName>
@@ -23667,10 +23669,10 @@
             <place type="AREA" xml:id="place_147">
                 <placeName xml:lang="en">Oliveira</placeName>
                 <location source="#org_geon">
-                    <geo>-5.78333, -42.75</geo>
+                    <geo>-20.69639, -44.82722</geo>
                 </location>
                 <idno type="jaraid">147</idno>
-                <idno type="geon">3393531</idno>
+                <idno type="geon">3455908</idno>
             </place>
             <place type="HLL" xml:id="place_19">
                 <placeName xml:lang="ar-Latn-x-ijmes">Bayt al-Dīn</placeName>
@@ -23685,19 +23687,25 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Jabla</placeName>
                 <placeName change="#d2e154" xml:lang="ar">جبلة</placeName>
                 <location source="#org_geon">
-                    <geo>28.59111, 42.59466</geo>
+                    <geo>35.36211, 35.92759</geo>
                 </location>
                 <idno type="jaraid">195</idno>
-                <idno type="geon">105540</idno>
+                <idno type="geon">169304</idno>
             </place>
             <place xml:id="place_553">
                 <placeName xml:lang="en">Cleveland</placeName>
+                <location source="#org_geon">
+                    <geo>41.4995, -81.69541</geo>
+                </location>
                 <idno type="jaraid">138</idno>
                 <idno type="geon">5150529</idno>
                 <idno type="oape">553</idno>
             </place>
             <place xml:id="place_554">
                 <placeName xml:lang="en">Terre Haute</placeName>
+                <location source="#org_geon">
+                    <geo>39.4667, -87.41391</geo>
+                </location>
                 <idno type="jaraid">139</idno>
                 <idno type="geon">4265737</idno>
                 <idno type="oape">554</idno>
@@ -23717,36 +23725,36 @@
             <tei:place type="LCTY" xml:id="place_241">
                 <placeName xml:lang="und-Latn">Solo</placeName>
                 <tei:location source="#org_geon">
-                    <tei:geo>-11.32062, 18.1206</tei:geo>
+                    <tei:geo>-7.55611, 110.83167</tei:geo>
                 </tei:location>
-                <tei:idno type="geon">7772535</tei:idno>
+                <tei:idno type="geon">1625812</tei:idno>
                 <idno type="jaraid">241</idno>
             </tei:place>
             <place type="LCTY" xml:id="place_114">
                 <placeName xml:lang="ar-Latn-x-ijmes">Al-Maḥmūdiyya</placeName>
                 <placeName change="#d2e154" xml:lang="ar">المحمودية</placeName>
                 <location source="#org_geon">
-                    <geo>33.54, 35.37056</geo>
+                    <geo>31.18352, 30.52448</geo>
                 </location>
                 <idno type="jaraid">114</idno>
-                <idno type="geon">6272181</idno>
+                <idno type="geon">360819</idno>
             </place>
             <place type="LCTY" xml:id="place_93">
                 <placeName xml:lang="ar-Latn-x-ijmes">Barqa</placeName>
                 <placeName change="#d2e154" xml:lang="ar">برقة</placeName>
                 <location source="#org_geon">
-                    <geo>36.1456, 36.49291</geo>
+                    <geo>31, 22.5</geo>
                 </location>
                 <idno type="jaraid">93</idno>
-                <idno type="geon">11554090</idno>
+                <idno type="geon">88252</idno>
             </place>
             <place type="MT" xml:id="place_214">
                 <placeName xml:lang="en">Weltevreden</placeName>
                 <tei:location source="#org_geon">
-                    <tei:geo>1.50528, 125.12694</tei:geo>
+                    <tei:geo>-6.17778, 106.82694</tei:geo>
                 </tei:location>
                 <idno type="jaraid">214</idno>
-                <idno type="geon">1980810</idno>
+                <idno type="geon">1644561</idno>
             </place>
             <place type="MT" xml:id="place_168">
                 <placeName xml:lang="ar-Latn-x-ijmes">Burummānā</placeName>
@@ -23786,10 +23794,10 @@
                 <placeName xml:lang="ar-Latn-x-ijmes">Qaytūlī</placeName>
                 <placeName change="#d2e154" xml:lang="ar">قيتولي</placeName>
                 <location source="#org_geon">
-                    <geo>35.05862, 47.31862</geo>
+                    <geo>33.5375, 35.55167</geo>
                 </location>
                 <idno type="jaraid">186</idno>
-                <idno type="geon">11357888</idno>
+                <idno type="geon">269122</idno>
             </place>
             <place type="VAL" xml:id="place_163">
                 <placeName xml:lang="en">Anfeh</placeName>
