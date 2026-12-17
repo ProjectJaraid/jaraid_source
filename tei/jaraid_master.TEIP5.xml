@@ -13829,7 +13829,7 @@
                <cell n="11"><persName ref="jaraid:pers:428" xml:lang="ar">محمد برقيبة</persName></cell><cell n="12"><placeName ref="geon:2464470 jaraid:place:13" xml:lang="ar">تونس</placeName></cell></row>
                <row n="548" role="data" xml:id="t1r548" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
-                     <date when="1896" xml:lang="und-Latn">1896</date>
+                     <date when="1895" xml:lang="und-Latn">1895</date>
                   </cell>
                   <cell n="2"/>
                   <cell n="3"/>
@@ -13839,12 +13839,12 @@
                   <cell n="5" xml:lang="und-Latn">
                      <placeName change="#d6e936 #d9e1057 #d9e1100" ref="geon:2485926 jaraid:place:41" xml:lang="und-Latn">Oran</placeName>
                   </cell>
-                  <cell n="6" xml:lang="und-Latn"> unknown</cell>
+                  <cell n="6" xml:lang="und-Latn"><persName>Elie Karsenty</persName></cell>
                   <cell n="7" xml:lang="und-Latn">
                      <lang xml:lang="und-Latn">Judeo-Arabic</lang>
                   </cell>
                   <cell n="8"/>
-                  <cell n="9"/>
+                  <cell n="9"><rs ref="#hNLI" xml:lang="und-Latn">NLoI</rs>: <ref target="https://www.nli.org.il/en/newspapers/tas/1895/02/08/01/page/1/">online between 8 February 1895 - 1 May 1896</ref></cell>
                   <cell change="#d2e947" n="10">
                      <title level="j" xml:lang="und-Latn">Maguid Micharim</title>
                   </cell>
@@ -68956,7 +68956,7 @@
                   <cell n="2" xml:lang="und-Latn">October/31</cell>
                   <cell n="3"/>
                   <cell n="4" xml:lang="und-Latn">
-                     <name xml:lang="und-Latn">Al-Fallāḥ</name>
+                     <name xml:lang="und-Latn">Al-Falāḥ</name>
                   </cell>
                   <cell n="5" xml:lang="und-Latn">
                      <placeName change="#d6e936 #d9e1057 #d9e1100" ref="geon:170654 jaraid:place:15" xml:lang="und-Latn">Damascus</placeName>
@@ -78386,7 +78386,7 @@
                   <cell n="2" xml:lang="und-Latn">September/8</cell>
                   <cell n="3"/>
                   <cell n="4" xml:lang="und-Latn">
-                     <name xml:lang="und-Latn">Al-Fallāḥ</name>
+                     <name xml:lang="und-Latn">Al-Falāḥ</name>
                   </cell>
                   <cell n="5" xml:lang="und-Latn">
                      <placeName change="#d6e936 #d9e1057 #d9e1100" ref="geon:104515 jaraid:place:78" xml:lang="und-Latn">Mecca</placeName>
@@ -87215,27 +87215,25 @@
                   <cell n="2" xml:lang="und-Latn">August</cell>
                   <cell n="3">May 1924</cell>
                   <cell n="4" xml:lang="und-Latn">
-                     <name xml:lang="und-Latn">Al-Dhākira al-Islāmiyya</name>
+                     <name xml:lang="und-Latn">Al-Dhakhīra al-Islāmiyya</name>
                   </cell>
                   <cell n="5" xml:lang="und-Latn">
                      <placeName change="#d9e1057 #d9e1100" ref="geon:1642911 jaraid:place:211" xml:lang="und-Latn">Batavia</placeName>
                   </cell>
                   <cell n="6" xml:lang="und-Latn">
-                     <persName ref="jaraid:pers:2744" xml:lang="und-Latn">Aḥmad b. Muḥammad
-                        Sūrkafī</persName>
+                     <persName ref="jaraid:pers:2744" xml:lang="und-Latn">Aḥmad b. Muḥammad al-Sūrkatī</persName>
                   </cell>
-                  <cell n="7" xml:lang="und-Latn">Arabic and <lang>Malay</lang> editions
-                     separately</cell>
+                  <cell n="7" xml:lang="und-Latn">Arabic and <lang>Malay</lang> editions separately</cell>
                   <cell n="8" xml:lang="und-Latn">
-                     <rs ref="#aMK" xml:lang="und-Latn">M-K</rs>
+                     <rs ref="#aMK" xml:lang="und-Latn">M-K</rs>, corrected based on the copy at <rs ref="#hPN" xml:lang="und-Latn">PN</rs>
                   </cell>
-                  <cell n="9" xml:lang="und-Latn"/>
+                  <cell n="9" xml:lang="und-Latn"><rs ref="#hPN" xml:lang="und-Latn">PN</rs></cell>
                   <cell n="10">
-                     <title level="j" xml:lang="ar">الذاكرة الاسلامية</title>
+                     <title level="j" xml:lang="ar">الذخيرة الاسلامية</title>
                   </cell>
-                  
-                  
-               <cell n="11"><persName ref="jaraid:pers:2744" xml:lang="ar">احمد ب. محمد سوركفي</persName></cell><cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName></cell></row>
+                  <cell n="11"><persName ref="jaraid:pers:2744" xml:lang="ar">احمد ب. محمد السوركتي</persName></cell>
+                  <cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName></cell></row>
+               
                <row n="3322" resp="#pAM" role="data" xml:id="t1r3334" xml:lang="und-Latn">
                   <cell n="1">
                      <date notAfter="1929-10-30" notBefore="1929-10-01" xml:lang="und-Latn">1929</date>
@@ -87360,11 +87358,29 @@
                   <cell n="8" xml:lang="und-Latn"><rs ref="#pJM">JM</rs></cell>
                   <cell n="9">?</cell>
                   <cell n="10"><title level="j" xml:lang="ar">المستلطف</title></cell>
+                  <cell n="11"><persName xml:lang="ar">جرجس بياضي</persName></cell><cell n="12"><placeName/></cell></row>
                   
                   
+                  <row xml:id="t1r3339" n="3339" role="data" resp="#pAM" xml:lang="und-Latn">
+                     <cell n="1">
+                        <date when="1922" xml:lang="und-Latn">1922?</date></cell>
+                     <cell n="2"/>
+                     <cell n="3"/>
+                     <cell n="4">
+                        <name xml:lang="ar-Latn-x-ijmes">Tafsīr al-Kitāb al-Muqaddas</name></cell>
+                     <cell n="5">
+                        <placeName ref="geon:360630 jaraid:place:1" xml:lang="und-Latn">Cairo</placeName></cell>
+                     <cell n="6">
+                        <persName xml:lang="ar-Latn-x-ijmes">Ḥāfiẓ Dāʾūd</persName></cell>
+                     <cell n="7" xml:lang="en">monthly; serialized exegesis of the Bible; entries translated by the editor (from <lang>English</lang>?); active in 1923, probably began publication in 1922</cell>
+                     <cell n="8"/>
+                     <cell n="9"/>
+                     <cell n="10"><title level="j" xml:lang="ar">تفسير الكتاب المقدس</title></cell>
+                     <cell n="11"><persName xml:lang="ar">حافظ داود</persName></cell>
+                     <cell n="12"><placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName></cell></row>
                   
                   
-               <cell n="11"><persName xml:lang="ar">جرجس بياضي</persName></cell><cell n="12"><placeName/></cell></row>
+             
                <!-- blank row to be used for future additions. Copy this row to the position immediatelly above this row.
                   Responsible contributors of data should be marked
                <row xml:id="t1rxxx" n="xxx" role="data" resp="#p" when="current date">
