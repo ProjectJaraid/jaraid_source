@@ -13850,7 +13850,7 @@
                   </cell>
                   
                   
-               <cell n="11"/><cell n="12"><placeName ref="geon:2485926 jaraid:place:41" xml:lang="ar">وهران</placeName></cell></row>
+               <cell n="11"><persName/></cell><cell n="12"><placeName ref="geon:2485926 jaraid:place:41" xml:lang="ar">وهران</placeName></cell></row>
                <row n="549" role="data" xml:id="t1r549" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
                      <date when="1896-09-27" xml:lang="und-Latn">1896</date>
@@ -87231,8 +87231,8 @@
                   <cell n="10">
                      <title level="j" xml:lang="ar">الذخيرة الاسلامية</title>
                   </cell>
-                  <cell n="11"><persName ref="jaraid:pers:2744" xml:lang="ar">احمد ب. محمد السوركتي</persName></cell>
-                  <cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName></cell></row>
+                  
+                  <cell n="11"><persName ref="jaraid:pers:2744" xml:lang="ar">احمد ب. محمد سوركفي</persName></cell><cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName></cell></row>
                
                <row n="3322" resp="#pAM" role="data" xml:id="t1r3334" xml:lang="und-Latn">
                   <cell n="1">
@@ -87376,8 +87376,8 @@
                      <cell n="8"/>
                      <cell n="9"/>
                      <cell n="10"><title level="j" xml:lang="ar">تفسير الكتاب المقدس</title></cell>
-                     <cell n="11"><persName xml:lang="ar">حافظ داود</persName></cell>
-                     <cell n="12"><placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName></cell></row>
+                     
+                     <cell n="11"><persName/></cell><cell n="12"><placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName></cell></row>
                   
                   
              
