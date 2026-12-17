@@ -583,7 +583,7 @@
                   </cell>
                   
                   
-               <cell n="11"><orgName ref="jaraid:org:4" xml:lang="ar">الحكومة</orgName> / <orgName ref="jaraid:org:5" xml:lang="ar">ديوان المدارس</orgName></cell><cell n="12"><placeName ref="geon:1146359 jaraid:place:6" xml:lang="ar">بولاق</placeName> / <placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName></cell></row>
+               <cell n="11"><orgName ref="jaraid:org:4" xml:lang="ar">الحكومة</orgName> / <orgName ref="jaraid:org:5" xml:lang="ar">ديوان المدارس</orgName></cell><cell n="12"><placeName ref="geon:1146359 jaraid:place:6"/> / <placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName></cell></row>
                <row n="6" role="data" xml:id="t1r6" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
                      <date when="1834" xml:lang="und-Latn">1834</date>
@@ -3655,7 +3655,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:62 oape:pers:3151" xml:lang="ar">ابراهيم المويلحي</persName></cell><cell n="12"><placeName ref="geon:2427123 jaraid:place:32" xml:lang="ar">نابولي</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:62 oape:pers:3151" xml:lang="ar">ابراهيم المويلحي</persName></cell><cell n="12"><placeName ref="geon:2427123 jaraid:place:32"/></cell></row>
                <row n="144" role="data" xml:id="t1r144" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
                      <date when="1879-07-25" xml:lang="und-Latn">1879</date>
@@ -3785,7 +3785,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:62 oape:pers:3151" xml:lang="ar">ابراهيم المويلحي</persName></cell><cell n="12"><placeName ref="geon:2427123 jaraid:place:32" xml:lang="ar">نابولي</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:62 oape:pers:3151" xml:lang="ar">ابراهيم المويلحي</persName></cell><cell n="12"><placeName ref="geon:2427123 jaraid:place:32"/></cell></row>
                <row n="149" role="data" xml:id="t1r149" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
                      <date when="1879" xml:lang="und-Latn">1879</date>
@@ -8158,7 +8158,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:242" xml:lang="ar">السيد علي البلكرامي الهندي</persName> / <persName ref="jaraid:pers:243" xml:lang="ar">ابو تراب محمد عبد الجبار خان</persName></cell><cell n="12"><placeName ref="geon:1176734 jaraid:place:43" xml:lang="ar">حيدراباد</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:242" xml:lang="ar">السيد علي البلكرامي الهندي</persName> / <persName ref="jaraid:pers:243" xml:lang="ar">ابو تراب محمد عبد الجبار خان</persName></cell><cell n="12"><placeName ref="geon:1176734 jaraid:place:43"/></cell></row>
                <row n="323" role="data" xml:id="t1r323" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
                      <date when="1889-03-02" xml:lang="und-Latn">1889</date>
@@ -12179,7 +12179,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:366 oape:pers:363" xml:lang="ar">شيخ فيليب الخازن</persName> / <persName ref="jaraid:pers:367 oape:pers:2949" xml:lang="ar">فريد الخازن</persName></cell><cell n="12"><placeName ref="geon:8041193 jaraid:place:52" xml:lang="ar">جونية</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:366 oape:pers:363" xml:lang="ar">شيخ فيليب الخازن</persName> / <persName ref="jaraid:pers:367 oape:pers:2949" xml:lang="ar">فريد الخازن</persName></cell><cell n="12"><placeName ref="geon:8041193 jaraid:place:52"/></cell></row>
                <row n="485" role="data" xml:id="t1r485" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
                      <date when="1895-04-29" xml:lang="und-Latn">1895</date>
@@ -21054,7 +21054,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:651" xml:lang="ar">د. لويس الخازن</persName> / <persName ref="jaraid:pers:652" xml:lang="ar">ابراهيم الهوراني</persName></cell><cell n="12"><placeName ref="geon:8041193 jaraid:place:52" xml:lang="ar">جونية</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:651" xml:lang="ar">د. لويس الخازن</persName> / <persName ref="jaraid:pers:652" xml:lang="ar">ابراهيم الهوراني</persName></cell><cell n="12"><placeName ref="geon:8041193 jaraid:place:52"/></cell></row>
                <row n="825" role="data" xml:id="t1r825" xml:lang="und-Latn">
                   <cell n="1" xml:lang="und-Latn">
                      <date when="1900" xml:lang="und-Latn">1900</date>
@@ -21849,7 +21849,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:683" xml:lang="en">?</persName></cell><cell n="12"><placeName ref="geon:11495534 jaraid:place:74">Madras</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:683" xml:lang="en">?</persName></cell><cell n="12"><placeName ref="geon:11495534 jaraid:place:74"/></cell></row>
                <row change="2019-02-27" n="865" resp="#pAM" role="data" xml:id="t1r865">
                   <cell n="1">
                      <date when="1895">1895</date>
@@ -21977,7 +21977,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:687" xml:lang="ar">سجعان عارج</persName></cell><cell n="12"><placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName> / <placeName ref="geon:8041193 jaraid:place:52" xml:lang="ar">جونية</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:687" xml:lang="ar">سجعان عارج</persName></cell><cell n="12"><placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName> / <placeName ref="geon:8041193 jaraid:place:52"/></cell></row>
                <row n="871" resp="#pAM" role="data" xml:id="t1r871">
                   <cell n="1">
                      <date when="1901-01-13">1901</date>
@@ -35951,7 +35951,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1129" xml:lang="ar">عبد الحق الانصاري</persName> / <persName ref="jaraid:pers:1130" xml:lang="ar">محمد الطهطاوي</persName></cell><cell n="12"><placeName ref="geon:8685944 jaraid:place:89" xml:lang="ar">طهطى</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1129" xml:lang="ar">عبد الحق الانصاري</persName> / <persName ref="jaraid:pers:1130" xml:lang="ar">محمد الطهطاوي</persName></cell><cell n="12"><placeName ref="geon:8685944 jaraid:place:89"/></cell></row>
                <row n="1388" resp="#pAM" role="data" xml:id="t1r1400" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1908-03-01" xml:lang="und-Latn">1908</date>
@@ -36004,7 +36004,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1132" xml:lang="ar">محمد علي حكشة</persName></cell><cell n="12"><placeName ref="geon:446089 jaraid:place:91" xml:lang="ar">طوخ</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1132" xml:lang="ar">محمد علي حكشة</persName></cell><cell n="12"><placeName ref="geon:446089 jaraid:place:91"/></cell></row>
                <row n="1390" resp="#pAM" role="data" xml:id="t1r1402" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1928-02-05" xml:lang="und-Latn">1928</date>
@@ -36519,7 +36519,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1147" xml:lang="ar">محمد طاهر المحيشي</persName></cell><cell n="12"><placeName ref="geon:11554090 jaraid:place:93" xml:lang="ar">برقة</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1147" xml:lang="ar">محمد طاهر المحيشي</persName></cell><cell n="12"><placeName ref="geon:11554090 jaraid:place:93"/></cell></row>
                <row n="1409" resp="#pAM" role="data" xml:id="t1r1421" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1903-07-03" xml:lang="und-Latn">1903</date>
@@ -39480,7 +39480,7 @@
                   </cell>
                   
                   
-               <cell n="11"><orgName ref="jaraid:org:7" xml:lang="ar">رسمية</orgName></cell><cell n="12"><placeName ref="geon:908111 jaraid:place:104" xml:lang="ar">مليلى</placeName></cell></row>
+               <cell n="11"><orgName ref="jaraid:org:7" xml:lang="ar">رسمية</orgName></cell><cell n="12"><placeName ref="geon:908111 jaraid:place:104"/></cell></row>
                <row n="1520" resp="#pAM" role="data" xml:id="t1r1532" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1911-10-12" xml:lang="und-Latn">1911</date>
@@ -51905,7 +51905,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1631" xml:lang="ar">مسيحة خليل الجرجاوي</persName></cell><cell n="12"><placeName ref="geon:7046973 jaraid:place:112" xml:lang="ar">قنى</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1631" xml:lang="ar">مسيحة خليل الجرجاوي</persName></cell><cell n="12"><placeName ref="geon:7046973 jaraid:place:112"/></cell></row>
                <row n="1988" resp="#pAM" role="data" xml:id="t1r2000" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1903-01-31" xml:lang="und-Latn">1903</date>
@@ -52012,7 +52012,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1634" xml:lang="ar">محمد زهران</persName></cell><cell n="12"><placeName ref="geon:6272181 jaraid:place:114" xml:lang="ar">المحمودية</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1634" xml:lang="ar">محمد زهران</persName></cell><cell n="12"><placeName ref="geon:6272181 jaraid:place:114"/></cell></row>
                <row n="1992" resp="#pAM" role="data" xml:id="t1r2004" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1922-03-31" xml:lang="und-Latn">1922</date>
@@ -52173,7 +52173,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1639" xml:lang="ar">القس ا. ه. طمسن</persName></cell><cell n="12"><placeName ref="geon:8685944 jaraid:place:89" xml:lang="ar">طهطى</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1639" xml:lang="ar">القس ا. ه. طمسن</persName></cell><cell n="12"><placeName ref="geon:8685944 jaraid:place:89"/></cell></row>
                <row n="1998" resp="#pAM" role="data" xml:id="t1r2010" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1929-03-01" xml:lang="und-Latn">1929</date>
@@ -58971,7 +58971,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1824" xml:lang="ar">جورج حداد</persName> / <persName ref="jaraid:pers:1844" xml:lang="ar">ناصر شاتيلى</persName></cell><cell n="12"><placeName ref="geon:2520403 jaraid:place:144" xml:lang="en">Campos</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1824" xml:lang="ar">جورج حداد</persName> / <persName ref="jaraid:pers:1844" xml:lang="ar">ناصر شاتيلى</persName></cell><cell n="12"><placeName ref="geon:2520403 jaraid:place:144"/></cell></row>
                <row n="2253" resp="#pAM" role="data" xml:id="t1r2265" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1913-11-15" xml:lang="und-Latn">1913</date>
@@ -59054,7 +59054,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:1847" xml:lang="ar">سعيد مطر</persName> / <persName ref="jaraid:pers:1848" xml:lang="ar">نجيب العسراوي</persName></cell><cell n="12"><placeName ref="geon:3393531 jaraid:place:147" xml:lang="en">Oliveira</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:1847" xml:lang="ar">سعيد مطر</persName> / <persName ref="jaraid:pers:1848" xml:lang="ar">نجيب العسراوي</persName></cell><cell n="12"><placeName ref="geon:3393531 jaraid:place:147"/></cell></row>
                <row n="2256" resp="#pAM" role="data" xml:id="t1r2268" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1921" xml:lang="und-Latn">1921</date>
@@ -66100,7 +66100,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2075" xml:lang="ar">سليم وهبة</persName></cell><cell n="12"><placeName ref="geon:11432730 jaraid:place:164" xml:lang="ar">جبيل</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2075" xml:lang="ar">سليم وهبة</persName></cell><cell n="12"><placeName ref="geon:11432730 jaraid:place:164"/></cell></row>
                <row n="2519" resp="#pAM" role="data" xml:id="t1r2531" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1928-01-01" xml:lang="und-Latn">1928</date>
@@ -66236,7 +66236,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2080" xml:lang="ar">يوسف الخوري البشعلاني</persName></cell><cell n="12"><placeName ref="geon:1127822 jaraid:place:167" xml:lang="ar">صليمى</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2080" xml:lang="ar">يوسف الخوري البشعلاني</persName></cell><cell n="12"><placeName ref="geon:1127822 jaraid:place:167"/></cell></row>
                <row n="2524" resp="#pAM" role="data" xml:id="t1r2536" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1906" xml:lang="und-Latn">1906</date>
@@ -66900,7 +66900,7 @@
                   </cell>
                   
                   
-               <cell n="11"/><cell n="12"><placeName ref="geon:8134087 jaraid:place:177" xml:lang="ar">الشويفات</placeName></cell></row>
+               <cell n="11"/><cell n="12"><placeName ref="geon:8134087 jaraid:place:177"/></cell></row>
                <row n="2549" resp="#pAM" role="data" xml:id="t1r2561" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1913-01-04" xml:lang="und-Latn">1913</date>
@@ -67586,7 +67586,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2124" xml:lang="ar">فائز غسطين</persName></cell><cell n="12"><placeName ref="geon:11357888 jaraid:place:186" xml:lang="ar">قيتولي</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2124" xml:lang="ar">فائز غسطين</persName></cell><cell n="12"><placeName ref="geon:11357888 jaraid:place:186"/></cell></row>
                <row n="2575" resp="#pAM" role="data" xml:id="t1r2587" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1912-02-11" xml:lang="und-Latn">1912</date>
@@ -72615,7 +72615,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2310" xml:lang="ar">فارس كنج</persName></cell><cell n="12"><placeName ref="geon:105540 jaraid:place:195" xml:lang="ar">جبلة</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2310" xml:lang="ar">فارس كنج</persName></cell><cell n="12"><placeName ref="geon:105540 jaraid:place:195"/></cell></row>
                <row n="2767" resp="#pAM" role="data" xml:id="t1r2779" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1923-05-28" xml:lang="und-Latn">1923</date>
@@ -78240,7 +78240,7 @@
                   </cell>
                   
                   
-               <cell n="11"><orgName ref="jaraid:org:124" xml:lang="ar">حكومة الاحتلال البرطانية</orgName></cell><cell n="12"><placeName ref="geon:1135214 jaraid:place:201" xml:lang="ar">كركك</placeName></cell></row>
+               <cell n="11"><orgName ref="jaraid:org:124" xml:lang="ar">حكومة الاحتلال البرطانية</orgName></cell><cell n="12"><placeName ref="geon:1135214 jaraid:place:201"/></cell></row>
                <row n="2981" resp="#pAM" role="data" xml:id="t1r2993" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1920-08-19" xml:lang="und-Latn">1920</date>
@@ -78606,7 +78606,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2482" xml:lang="ar">الطيب المسلمي</persName></cell><cell n="12"><placeName ref="geon:1450486 jaraid:place:208" xml:lang="ar">مكلى</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2482" xml:lang="ar">الطيب المسلمي</persName></cell><cell n="12"><placeName ref="geon:1450486 jaraid:place:208"/></cell></row>
                <row n="2995" resp="#pAM" role="data" xml:id="t1r3007" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1923" xml:lang="und-Latn">1923</date>
@@ -79039,7 +79039,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2496" xml:lang="ar">محمد ابن عقيل</persName></cell><cell n="12"><placeName ref="geon:1980810 jaraid:place:214" xml:lang="en">Weltevreden</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2496" xml:lang="ar">محمد ابن عقيل</persName></cell><cell n="12"><placeName ref="geon:1980810 jaraid:place:214"/></cell></row>
                <row n="3011" resp="#pAM" role="data" xml:id="t1r3023" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1923-11-01" xml:lang="und-Latn">1923</date>
@@ -81673,7 +81673,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2571" xml:lang="ar">عبد المسيح وزيريان</persName></cell><cell n="12"><placeName ref="geon:8134087 jaraid:place:177" xml:lang="ar">الشويفات</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2571" xml:lang="ar">عبد المسيح وزيريان</persName></cell><cell n="12"><placeName ref="geon:8134087 jaraid:place:177"/></cell></row>
                <row n="3111" resp="#pAM" role="data" xml:id="t1r3123" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1918-02-01" xml:lang="und-Latn">1918</date>
@@ -81700,7 +81700,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2572" xml:lang="ar">وديع نقولا حنا</persName></cell><cell n="12"><placeName ref="geon:8134087 jaraid:place:177" xml:lang="ar">الشويفات</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2572" xml:lang="ar">وديع نقولا حنا</persName></cell><cell n="12"><placeName ref="geon:8134087 jaraid:place:177"/></cell></row>
                <row n="3112" resp="#pAM" role="data" xml:id="t1r3124" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1919-07-01" xml:lang="und-Latn">1919</date>
@@ -81727,7 +81727,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2573" xml:lang="ar">عفيفة فندي صعب</persName></cell><cell n="12"><placeName ref="geon:8134087 jaraid:place:177" xml:lang="ar">الشويفات</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2573" xml:lang="ar">عفيفة فندي صعب</persName></cell><cell n="12"><placeName ref="geon:8134087 jaraid:place:177"/></cell></row>
                <row n="3113" resp="#pAM" role="data" xml:id="t1r3125" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1925-09-01" xml:lang="und-Latn">1925</date>
@@ -81991,7 +81991,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2579" xml:lang="ar">الشيخ عيسى المعلوف</persName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221" xml:lang="ar">المعلقة</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2579" xml:lang="ar">الشيخ عيسى المعلوف</persName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221"/></cell></row>
                <row n="3123" resp="#pAM" role="data" xml:id="t1r3135" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1919-03-01" xml:lang="und-Latn">1919</date>
@@ -82017,7 +82017,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2580" xml:lang="ar">مريم الزمار</persName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221" xml:lang="ar">المعلقة</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2580" xml:lang="ar">مريم الزمار</persName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221"/></cell></row>
                <row n="3124" resp="#pAM" role="data" xml:id="t1r3136" xml:lang="und-Latn">
                   <cell n="1">
                      <date notAfter="1925-01-31" notBefore="1925-01-01" xml:lang="und-Latn">1925</date>
@@ -82043,7 +82043,7 @@
                   </cell>
                   
                   
-               <cell n="11"><orgName ref="jaraid:org:102" xml:lang="ar">جمعية مار منصور</orgName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221" xml:lang="ar">المعلقة</placeName></cell></row>
+               <cell n="11"><orgName ref="jaraid:org:102" xml:lang="ar">جمعية مار منصور</orgName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221"/></cell></row>
                <row n="3125" resp="#pAM" role="data" xml:id="t1r3137" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1926-04-01" xml:lang="und-Latn">1926</date>
@@ -82068,7 +82068,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2581" xml:lang="ar">فؤاد رزق</persName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221" xml:lang="ar">المعلقة</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2581" xml:lang="ar">فؤاد رزق</persName></cell><cell n="12"><placeName ref="geon:266045 jaraid:place:182" xml:lang="ar">زحلة</placeName> / <placeName ref="geon:166829 jaraid:place:221"/></cell></row>
                <row n="3126" resp="#pAM" role="data" xml:id="t1r3138" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1929-11-01" xml:lang="und-Latn">1929</date>
@@ -82334,7 +82334,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:644" xml:lang="ar">سجعان عارج سعادة</persName></cell><cell n="12"><placeName ref="geon:8041193 jaraid:place:52" xml:lang="ar">جونية</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:644" xml:lang="ar">سجعان عارج سعادة</persName></cell><cell n="12"><placeName ref="geon:8041193 jaraid:place:52"/></cell></row>
                <row n="3136" resp="#pAM" role="data" xml:id="t1r3148" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1910-06-01" xml:lang="und-Latn">1910</date>
@@ -86464,7 +86464,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2715" xml:lang="ar">عرفي</persName></cell><cell n="12"><placeName ref="geon:1135214 jaraid:place:201" xml:lang="ar">كركك</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2715" xml:lang="ar">عرفي</persName></cell><cell n="12"><placeName ref="geon:1135214 jaraid:place:201"/></cell></row>
                <row n="3292" resp="#pAM" role="data" xml:id="t1r3304" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1902-12-01" xml:lang="und-Latn">1902</date>
@@ -86895,7 +86895,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2726" xml:lang="ar">احمد سوركتي الانصاري</persName></cell><cell n="12"><placeName ref="geon:1980810 jaraid:place:214" xml:lang="en">Weltevreden</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2726" xml:lang="ar">احمد سوركتي الانصاري</persName></cell><cell n="12"><placeName ref="geon:1980810 jaraid:place:214"/></cell></row>
                <row n="3308" resp="#pAM" role="data" xml:id="t1r3320" xml:lang="und-Latn">
                   <cell n="1">
                      <date notAfter="1928-06-30" notBefore="1928-06-01" xml:lang="und-Latn">1928</date>
@@ -87288,7 +87288,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2750" xml:lang="ar">محمد ب. عقيل ب. يحيى</persName></cell><cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName> / <placeName ref="geon:7772535 jaraid:place:241" xml:lang="und-Latn">Solo</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2750" xml:lang="ar">محمد ب. عقيل ب. يحيى</persName></cell><cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName> / <placeName ref="geon:7772535 jaraid:place:241"/></cell></row>
                <row n="3323" resp="#pAM" role="data" xml:id="t1r3335" xml:lang="und-Latn">
                   <cell n="1">
                      <date when="1927" xml:lang="und-Latn">1927</date>
