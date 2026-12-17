@@ -16251,9 +16251,17 @@
                   <cell n="8" xml:lang="und-Latn">
                      <rs ref="#agt" xml:lang="und-Latn">Ṭ</rs>, <rs ref="#ags" xml:lang="und-Latn">S</rs>, <rs ref="#aghart2" xml:lang="und-Latn">+!</rs></cell>
                   <cell n="9" xml:lang="und-Latn">
+<<<<<<< Updated upstream
                      <rs ref="#hLOC" xml:lang="und-Latn">LOC</rs>, <rs ref="#hCU" xml:lang="und-Latn">CU</rs>, <rs ref="#hBNF" xml:lang="und-Latn">BnF</rs>,
                         <rs ref="#hDKQ" xml:lang="und-Latn">DKQ</rs>?, <rs ref="#hIU" xml:lang="und-Latn">IÜ</rs>, <rs ref="#hAUC" xml:lang="und-Latn">AUC</rs>
                      (microform), <rs ref="#hUCH" xml:lang="und-Latn">UCH</rs>: v1-6
+=======
+                     <rs ref="#hLOC" xml:lang="und-Latn">LOC</rs>, <rs ref="#hCU"
+                        xml:lang="und-Latn">CU</rs>, <rs ref="#hBNF" xml:lang="und-Latn">BnF</rs>,
+                        <rs ref="#hDKQ" xml:lang="und-Latn">DKQ</rs>?, <rs ref="#hIU"
+                        xml:lang="und-Latn">IÜ</rs>, <rs ref="#hAUC" xml:lang="und-Latn">AUC</rs>
+                     (microform), <rs ref="#hCh" xml:lang="und-Latn">UCH</rs>: v1-6
+>>>>>>> Stashed changes
                      (1898-1903)</cell>
                   <cell change="#d2e947" n="10">
                      <title level="j" xml:lang="ar">انيس الجليس</title>

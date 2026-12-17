@@ -2919,10 +2919,10 @@
                 <idno type="oape">451</idno>
             </person>
             <person xml:id="person_2744">
-                <persName xml:id="persName_2744.1" xml:lang="ar-Latn-x-ijmes">Aḥmad b. Muḥammad Sūrkafī</persName>
-                <tei:persName change="#d9e351" corresp="#persName_2744.1" type="flattened" xml:id="persName_2744.1.1" xml:lang="ar-Latn-x-ijmes">AḥmadbMuḥammadSūrkafī</tei:persName>
-                <persName change="#d2e311" xml:id="persName_2744.2" xml:lang="ar">احمد ب. محمد سوركفي</persName>
-                <tei:persName change="#d9e351" corresp="#persName_2744.2" type="flattened" xml:id="persName_2744.2.1" xml:lang="ar">احمدبمحمدسوركفي</tei:persName>
+                <persName xml:id="persName_2744.1" xml:lang="ar-Latn-x-ijmes">Aḥmad b. Muḥammad al-Surkatī</persName>
+                <tei:persName change="#d9e351" corresp="#persName_2744.1" type="flattened" xml:id="persName_2744.1.1" xml:lang="ar-Latn-x-ijmes">AḥmadbMuḥammadalSurkatī</tei:persName>
+                <persName change="#d2e311" xml:id="persName_2744.2" xml:lang="ar">احمد بن محمد سركتي</persName>
+                <tei:persName change="#d9e351" corresp="#persName_2744.2" type="flattened" xml:id="persName_2744.2.1" xml:lang="ar">احمدبنمحمدسركتي</tei:persName>
                 <idno type="jaraid">2744</idno>
             </person>
             <person xml:id="person_2722">
@@ -19603,6 +19603,13 @@
                 <persName change="#d2e351" xml:id="persName_2751.2" xml:lang="ar">سيف الدين كيلاني زاده</persName>
                 <tei:persName change="#d9e351" corresp="#persName_2751.2" type="flattened" xml:id="persName_2751.2.1" xml:lang="ar">سيفالدينكيلانيزاده</tei:persName>
                 <idno type="jaraid">2751</idno>
+            </person>
+            <person xml:id="person_2752">
+                <persName xml:id="persName_2752.1" xml:lang="ar-Latn-x-ijmes">Ḥāfiẓ Dāʾūd</persName>
+                <tei:persName corresp="#persName_2752.1" type="flattened" xml:id="persName_2752.1.1" xml:lang="ar-Latn-x-ijmes">ḤāfiẓDāʾūd</tei:persName>
+                <persName xml:id="persName_2752.2" xml:lang="ar">حافظ داود</persName>
+                <tei:persName corresp="#persName_2752.2" type="flattened" xml:id="persName_2752.2.1" xml:lang="ar">حافظداود</tei:persName>
+                <idno type="jaraid">2752</idno>
             </person>
             <person xml:id="person_17">
                 <persName xml:id="persName_17.1" xml:lang="en"> <forename xml:lang="en">Peter</forename> <surname xml:lang="en">Magierski</surname> </persName>
