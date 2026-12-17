@@ -87259,7 +87259,7 @@
                   </cell>
                   
                   
-               <cell n="11"><persName ref="jaraid:pers:2744" xml:lang="ar">احمد ب. محمد سوركفي</persName></cell><cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName></cell></row>
+               <cell n="11"><persName ref="jaraid:pers:2744" xml:lang="ar">احمد بن محمد سركتي</persName></cell><cell n="12"><placeName ref="geon:1642911 jaraid:place:211" xml:lang="ar">جاكارتا</placeName></cell></row>
                <row n="3322" resp="#pAM" role="data" xml:id="t1r3334" xml:lang="und-Latn">
                   <cell n="1">
                      <date notAfter="1929-10-30" notBefore="1929-10-01" xml:lang="und-Latn">1929</date>
@@ -87406,7 +87406,7 @@
                   <cell n="10"><title level="j" xml:lang="ar">تفسير الكتاب المقدس</title></cell>
                   
                   
-               <cell n="11"><persName/></cell><cell n="12"><placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName></cell></row>
+               <cell n="11"><persName xml:lang="ar">حافظ داود</persName></cell><cell n="12"><placeName ref="geon:360630 jaraid:place:1" xml:lang="ar">القاهرة</placeName></cell></row>
                <!-- blank row to be used for future additions. Copy this row to the position immediatelly above this row.
                   Responsible contributors of data should be marked
                <row xml:id="t1rxxx" n="xxx" role="data" resp="#p" when="current date">
