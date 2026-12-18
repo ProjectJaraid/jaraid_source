@@ -5,7 +5,8 @@ RUN apt-get update && apt-get -y install openjdk-11-jdk-headless \
   curl \
   zip 
 RUN apt-get update && apt-get -y install git \
-  libsaxonhe-java 
+  libsaxonhe-java \
+  python3
 RUN echo "#! /bin/bash" > /usr/local/bin/saxon \
     && echo "java -jar /usr/share/java/Saxon-HE.jar \$*" >> /usr/local/bin/saxon \
     && chmod 755 /usr/local/bin/saxon
